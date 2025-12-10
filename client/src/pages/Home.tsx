@@ -110,7 +110,7 @@ export default function Home() {
               whileHover={{ y: -10 }}
             >
               <img 
-                src="/images/hero-learning.png" 
+                src="/images/hero.png" 
                 alt="Online learning illustration" 
                 className="w-full h-auto rounded-2xl shadow-2xl shadow-gray-200"
               />
@@ -209,7 +209,7 @@ export default function Home() {
               <img 
                 src="/images/features.png" 
                 alt="Features illustration" 
-                className="w-full h-auto rounded-lg hover:scale-[1.02] transition-transform duration-500"
+                className="w-full h-auto rounded-2xl hover:scale-[1.02] transition-transform duration-500"
               />
             </motion.div>
 
