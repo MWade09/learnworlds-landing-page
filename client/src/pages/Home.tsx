@@ -444,7 +444,7 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             >
               <img 
-                src="/images/success-stories.png" 
+                src="/images/success-stories.webp" 
                 alt="Success stories illustration" 
                 className="w-full h-auto rounded-2xl"
               />
